@@ -1,0 +1,709 @@
+{
+  "query": "GLP OR 비만치료",
+  "source": "Google News RSS (public, no login)",
+  "fetchedAt": "2026-08-27T06:19:30.6829540Z",
+  "collectedCount": 100,
+  "deduplicatedCount": 88,
+  "items": [
+    {
+      "id": 1,
+      "title": "위고비·마운자로, 청소년이 맞아도 될까?...GLP-1 비만치료제의 처방 기준 ①",
+      "source": "하이닥",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZXRHVDljd2ZKUVE2T3JCbWJuNjUwaEZ5NHJseHNEY0pDOWJaRGYtRkdwOVVIaGR0S3F0VTdqTmlEaWRLQWx6LUxMc19UUzFTd1RxcUZENXViam5OTThDcU1yS3RfSFltbWc?oc=5",
+      "publishedAt": "2026-08-19T07:10:00.0000000Z"
+    },
+    {
+      "id": 2,
+      "title": "‘에페’ 출격에 위고비·마운자로 긴장…국산 비만약 1호, ‘月 30만원’ 벽 흔드나 - 조선비즈",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlhkZnVVY3NKWlItWmxnVDBmb0lQb3NYTzItNVByUm4xbGFsLXRfN1NlLXJTcmo0YUhMdkNfaFJvSC1PMDY3ZUFXb3REUmxnSURNeDh4WTBvcHdSYURUT3ZTdThJWUxieDhYemJZWnVSYXhEZVhucUtyR200NXRNRnIxRVdKeDDSAZsBQVVfeXFMT1RFcExaSmNRdFhGOHcyMy1RVFY0bG1UUWlQOXRTQ3lha0hEZWVvd3pfam9STURIcXNOcVI4X2xhYTRtUGp4MjdOYU5Wci1yVi1HeDRpVzVBUTdneW90SS1CZjNRb1d6NVllbjFpcWQyczd0YzhmTU5zMUpIdXh6WGt1dFRoVDJWQXRIYWd4aDZhVm95SzJvRldTeEk?oc=5",
+      "publishedAt": "2026-08-24T07:51:00.0000000Z"
+    },
+    {
+      "id": 3,
+      "title": "경구 위고비, 비만약 '새 환자' 확보… 신규처방 80% 'GLP-1 초치료'",
+      "source": "히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FeXpwWnhpZWVDWVk5RWotb3pLMUJwTXpheENxRlVVaDNmTUJRc1BHdHlOU2VicXpKR05lTHpRVVp6QXA3LWNfSzVMS0Fxb2pTNEZ6RUFPaE1yMU1ZaGZBVHNVUEItV0lGcXZF?oc=5",
+      "publishedAt": "2026-08-24T07:00:00.0000000Z"
+    },
+    {
+      "id": 4,
+      "title": "마른 당뇨에서 비만 동반 당뇨로…GLP-1·CGM이 바꾼 ‘대사질환 통합관리’",
+      "source": "바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fU2ZmLWRkalBrbXNxNFRMRWVtN1ZDLWZ0d0QyZDNmaTB2eXBZZG4tMy0tMVVIaXVqTkVrX0Z5NWxjZm8wRWJDTjFpNXlsbnVnNzBURW1WZG5ZM3VlcWI3S1A4THpILTg3R1l6Vw?oc=5",
+      "publishedAt": "2026-08-25T02:05:46.0000000Z"
+    },
+    {
+      "id": 5,
+      "title": "“GLP-1도 맞춤치료”…엔젠바이오, 치료·부작용 예측검사 만든다",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsVVVLQWlZZUVPb0dRajhmbkVncHZYdGkwTzZRQ1oxNmRwNVlFZ1B6ZmtJOTdDVElKTjZsTzZOVWZBVUxrd3JoTTRXSEhIZw?oc=5",
+      "publishedAt": "2026-08-21T05:33:59.0000000Z"
+    },
+    {
+      "id": 6,
+      "title": "한미약품 3조 5000억 잭팟…비만치료 새 패러다임",
+      "source": "데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HdHJHRk0tLWRkUkVMNzFwR2NxaTlrcGRKSHFPdUp6ZlR5N2tydHdxQVk1QWNxNnFBMEJ1TEkzSmZZbndsblNmYkwxTHhTRmF2RjVVamdmVUJieEZPMDZhMk5sYnhnLW1l?oc=5",
+      "publishedAt": "2026-08-24T11:55:00.0000000Z"
+    },
+    {
+      "id": 7,
+      "title": "한미약품, GLP-1 비만 신약 ‘에페’ 서사 담은 ‘H.O.P 다큐’ 제작",
+      "source": "약업신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NUEJtQkgwdjIzQVFTdU5wbXB2REJmYXF2ZHZFVmU4SHZia2JfN0h4dXptQi0tYnVGQmZhM0NUVk5ZNzl5YjhNNmk5VEJnM2hDYzl4ZmdLYnBjeWNVS3dYdWV3TTJ5WDZudGpIYV93LW9HUQ?oc=5",
+      "publishedAt": "2026-08-25T06:35:00.0000000Z"
+    },
+    {
+      "id": 8,
+      "title": "비만치료제 통념 뒤집혀…'식욕 스위치' 켜니 지방 감소",
+      "source": "DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HaDRkRmFkODF1MGJTZDRGTTJXU1F1UWV2VU5wRTl2SmtjczhwUl9IcS1hTF9mR201WDhjUzcyOUFvbndJLUxud3p4YUUzWGJYUU41OWNVc1BLeDQ5akJHcUp4Wi16WnhVTWRnQk9sNU5zNTJGRjNUTHhxdmdEdw?oc=5",
+      "publishedAt": "2026-08-12T07:00:00.0000000Z"
+    },
+    {
+      "id": 9,
+      "title": "한미약품, GLP-1 비만 신약 '에페' 개발사 담은 브랜드 다큐 제작",
+      "source": "팜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vYUdlcHZJWWxidk8wbTZfSUV3U2VNeUNtLWJKSmttb3JCbmZmYk1SSmlPajR0N0MzaE5sTE84b1BRQXdfU3N1UkhGdlVZN1pwQWNWT2psQ0dyX1dqSU9fX2lkVzQ2bV9MTjB6cg?oc=5",
+      "publishedAt": "2026-08-25T05:44:19.0000000Z"
+    },
+    {
+      "id": 10,
+      "title": "韓선 28만원, 日선 13만원…비만치료 ‘스시자로’ 불법반입 급증",
+      "source": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vZTVRZXY4SWY4YklTbFRzaGtrYlUwdUw2UzVodnNBNUJLZmJlVzNET3dpT1owODR0b2xwWnhjNUVTaUNGWUEwdHVWcmkteGo5UEh3VEFRdzhEUkJhUlN3dkhMT0lNMmpWYWRsX3hzUUkxdUhSTGfSAWZBVV95cUxNTXo5Q2dDbVdMYVFnUjVJS1E3TlVLLV9LRll6REUydkx3NV9VemFsbkhmaTdDVjFJb09NbDVuZ2t6RVBTVmx4cGpzQkpnU3FzS216Z1kxd21WSHR1UlVpczA0RHh0aVE?oc=5",
+      "publishedAt": "2026-08-24T11:30:00.0000000Z"
+    },
+    {
+      "id": 11,
+      "title": "아밀릭스, 'GLP-1 길항제' 비만수술後 저혈당증 3상 \"히트\"",
+      "source": "바이오스펙테이터",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQend0RjJCTkdwUVZrRkNETF9PRmtaSDAxQjBHc2kwUHp1VjBNam1RMlRXejVVeERWenJPaGpZVjhaZGhDY2xsSUtVa0ltSVhjbElXYlhwOA?oc=5",
+      "publishedAt": "2026-08-20T01:28:00.0000000Z"
+    },
+    {
+      "id": 12,
+      "title": "엔젠바이오, GLP-1 치료반응·부작용 예측 검사 개발 착수",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yejk5R0RCYTlwWmdteVhpN0g5bmEwN2VMN0JibmZMRTNJUWFXX0Q1eTBLMWZWZlBHT2xvM0p2WGtzeS1LeVE?oc=5",
+      "publishedAt": "2026-08-20T23:39:49.0000000Z"
+    },
+    {
+      "id": 13,
+      "title": "엔젠바이오, GLP-1 치료반응·부작용 예측검사 개발 착수",
+      "source": "히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tSU81VEFFUG1WQlVWQWQzZGNoZUh3MUx2aDQ1Mi1KaFNLRUVIQUY1djlWTUNJSWc3T0RacFM1SUVnMXNYb2xnNl9iWGZYV2hQSTdveEsweDJPdENoRWhZVVB4TDdUdHBub284?oc=5",
+      "publishedAt": "2026-08-19T07:00:00.0000000Z"
+    },
+    {
+      "id": 14,
+      "title": "펩트론, ‘월 1회 GLP-1 비만약’ 세마글루타이드 임상 1상 신청 - 조선비즈",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkw1NGtYeVFsMEN3QU9EWEFOdHZadWJHWWo2aXR5R3RMNFJsOXY0ZldseUNKT2NSSkdtVktJS2psVHY4TGZRdE5BZzNZaUJiYWY3TEFWbXZfa0k4SHgxZmVNUjJRbnNnVV9PT3M4bGRUSTM3TERORWJjVHZMY0F4TURKNVljYkXSAZsBQVVfeXFMUDR4WUJLSXZ6RjZFUnFaVGhQRlJWZHZoZDhPZF9OVHkyMXlkbGpjQXIwUTdQMVZTb0JUb1lBczFuWnpYck9LeU5DdVk0a3c2WHhoUE5NUnhDNlVyaDZHUF9qZnZqbC1ya0lhakVCejRxdkJmcG9YMnBNUFZHU1hBMDctdTJmQUxUa0FJOS1LU0dPNDQzQTFWV012ejA?oc=5",
+      "publishedAt": "2026-08-25T08:56:00.0000000Z"
+    },
+    {
+      "id": 15,
+      "title": "엔젠바이오, GLP-1 치료 맞춤검사 개발 착수…비만 정밀의료 시장 진출",
+      "source": "바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51bjJtQXhjOGUxYVlpR3YxREkzcVBhcllVVEhuYWhDTXNRM29pTTF4UHpOVzhKQVdZWTZ0R1JOVUtnNEFxZXZ2dzNhaWVacmxmZ285bVRWWFplRUF0ZVd4enBhVXR2Ny02d2Iteg?oc=5",
+      "publishedAt": "2026-08-21T01:42:14.0000000Z"
+    },
+    {
+      "id": 16,
+      "title": "엔젠바이오, 인천세종병원과 ‘GLP-1 맞춤치료’ 임상 협력",
+      "source": "바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUYU1JNDdqYV9QNEYtdDN5ZUozdWJqcnNlMGdDX1dRY2dUX2tLVGh0UWtVYThBaEFmSml0SHVXZTJ0eURhc2VEMjRzSFJFenIwOWVzVzZGNWlqTGtnU0xpT09HRmg0VE9VQWs5SQ?oc=5",
+      "publishedAt": "2026-08-27T01:52:53.0000000Z"
+    },
+    {
+      "id": 17,
+      "title": "엔젠바이오, 인천세종병원과 GLP-1 맞춤치료 솔루션 개발 협력",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xLWdrZU54ejh2YkRzSHFtaEdKbWxzZlduMDRXVlh1ZnAtUGh1M0xoY1FuR3FRZFJnUVJDZmRkNEtYRFRYRDVKSy0ydzlnTmlyOWtacA?oc=5",
+      "publishedAt": "2026-08-27T00:10:54.0000000Z"
+    },
+    {
+      "id": 18,
+      "title": "엔젠바이오, GLP-1 치료반응·부작용 예측 검사 개발 착수",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByeEd5bWFJSjhFVzY4ZEZqVndaMzlscmYxVEg3V2htUWJWYWtNMXFPLU9WdDBlTDJVNnJyZVIxNzlCc2RYRTVtTndOTQ?oc=5",
+      "publishedAt": "2026-08-20T23:39:49.0000000Z"
+    },
+    {
+      "id": 19,
+      "title": "[영상] GLP-1 췌장염 이상사례 보고…영국 '경고 강화'·한국 '모니터링'",
+      "source": "히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cEVuTkxnaThOQ1hZMWlGZy1fRm91bGpxZVBSVjRXZVp6T0lIZWc5WFhoSUh2ZnU2UmZWNWhXQlZzdzBfSUVJMk8zVXFzb0pmVy1qYlNOaDJBcE9LYi0waVBVSmtNc0RxZFpB?oc=5",
+      "publishedAt": "2026-08-19T08:46:28.0000000Z"
+    },
+    {
+      "id": 20,
+      "title": "[돋보기] '비만치료에 진심' 한미약품, 최대 3.5조 러브콜",
+      "source": "신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NaGR3YktxZjlwdTVDdUVLRkNiLWRzMTZ6N2JXRFFBZEcxNE5LREQyMzdYcW1IY3ZoUnAyZzlVaWpVT3FIT2xiZlhkalhUMWRNV3o3VjhVSGFrdktzUjNjTGJoQzdvOEtDOXE4STV1Ukc?oc=5",
+      "publishedAt": "2026-08-24T08:25:00.0000000Z"
+    },
+    {
+      "id": 21,
+      "title": "엔젠바이오, 마운자로·위고비 등 GLP-1 반응·이상반응 유전자 검사 개발",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16M04xbVRmVS05VzVIYjM2c05WQ2QteFp0UWMtZU5vSWdDVGcxNFBEWHE4OFBpakZReUNEaVdYTmRMOGZhUGF5aTVYTS05ZlpoaUlldDZ5UFgyZw?oc=5",
+      "publishedAt": "2026-08-20T23:48:54.0000000Z"
+    },
+    {
+      "id": 22,
+      "title": "살 빼는 주사 맞았더니 발기력까지?…GLP-1의 뜻밖의 효과",
+      "source": "헬스코리아뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iYWxCbnhscFNONVI2QU1NaUNQcGpweWpXWlU2TllQNFg5VXAySjR1V3NPeE95NnREQno1Zkp2REdPVlJIZk1BaDFkSE05SzdnUlgxdEY3dEpWbnk5aWlYQkJfQXlITms?oc=5",
+      "publishedAt": "2026-08-24T05:59:08.0000000Z"
+    },
+    {
+      "id": 23,
+      "title": "FDA, 외국산 GLP-1 원료 수입 문턱 높였다…평가시설 21% 규제요건 미충족",
+      "source": "헬스코리아뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hMURyd2l1N2hGdHk2aWhDek1oYm80YkNUZ1prdHZaRTFWbkxZX0dFeFcyS3RpWUM4bC02c05rR3Q4MjZXRWxjV3pKUFFUdkdjcjBHQXNXVWVUNzZwX2R1N1JwbTBuYVE?oc=5",
+      "publishedAt": "2026-08-23T03:46:35.0000000Z"
+    },
+    {
+      "id": 24,
+      "title": "HK이노엔, GLP-1 독자 물질 확보 나서 … 도입·자체 비만 신약 쌍끌이 ‘가동’",
+      "source": "헬스코리아뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85VklXLXN3QlpfZDkyMk5OanZNWlF2MFp2MmIwbEh1SkJERDJpYnNhTktGVGpGSE9nUHpNRXhlZmh3U2xOTVFPc1N0LTRtVkpUMEJ5QmdieGlsN3FZMkxTcU1rWEhUWm8?oc=5",
+      "publishedAt": "2026-08-24T15:01:00.0000000Z"
+    },
+    {
+      "id": 25,
+      "title": "엔젠바이오, GLP-1 비만약 정밀 검사 솔루션 개발 착수",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aY3l4dHNjS0NtS1E1LS1JX1dQZnZjRmdyeHhPY1U4MDE5akdrNENlU3NBa0k0X004UGRXcmFmZV82Rm5KaWl5RWZCVXh5ZU5MS3Z5U195QXNCMDh3WURYMDc0NXk?oc=5",
+      "publishedAt": "2026-08-21T08:04:39.0000000Z"
+    },
+    {
+      "id": 26,
+      "title": "The Effects of GLP-1 Use on Mental Health, Self-rated Health, Employment and Marriage",
+      "source": "KDI 경제교육·정보센터",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqWkRCQTROeENUUVRlLXhGUVJPZU9aOFhlN3NYd3JUWlZLMVVTWXEyWXVuMHVJTkZsWUlJUW5UNkYta2pQX1lLZFlvNXhCRzlZQmNyR0ZtaGI4WTFqelFVVDg1ekduSXNaTUJkNFROeW9KUQ?oc=5",
+      "publishedAt": "2026-08-20T09:47:41.0000000Z"
+    },
+    {
+      "id": 27,
+      "title": "위고비의 반전… 식욕 스위치 활성화한다",
+      "source": "주간조선",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5saERPd191SGdxMGlOUUVfWVZxT01Oa1RneTlFakxqcHk5emxvWlpCTzlzckl6amFCR2l4UUk1eGI4cmVydUhBbkpCU084ZXFiMmFpbmwzVEV0VVBOTUlhM3B2ei1QU0JPQVHSAW5BVV95cUxNWFVUa1M2dTc0QmxZZlRMWHlDM0lFZEdCRGFZUXRNekd1SlBkVk00VW5FeThycmhXbHp3NTVRZTEzUWRXRzNOeDhxRUpPYUJxUGlsNzBKOUJHbkdBeFZYSVFZcE9yMmh1dkJvNUUwUQ?oc=5",
+      "publishedAt": "2026-08-21T02:43:55.0000000Z"
+    },
+    {
+      "id": 28,
+      "title": "엥겔의 법칙, GLP-1 계열 비만치료제 그리고 식품 소비의 미래",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HRmp1c0Y3dlY2ZHpDdlNOLUFPRDE2cS1ITGo4MFVMZHFva0xlN1pXR1FBak9Wd3dvRjd0ZF8tVC00UjluNGdYZlNxb3V4LXBRQ3N1Y3R4cGhKQQ?oc=5",
+      "publishedAt": "2026-08-20T06:24:06.0000000Z"
+    },
+    {
+      "id": 29,
+      "title": "한미약품, 국내 첫 GLP-1 비만신약 ‘에페’ 개발 서사 다큐 제작",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PWGw4NXVUTDdLd2haS1BsWjlRaUVId2JjOEdkTmJ5SF8tbG5kQWJva3BwY29XUy1sc0FwN1hTc2Uzal9SVUNxMWdTZkp2cWMtVjVBUUkzMVNjcW9teUJyeE4yWWg?oc=5",
+      "publishedAt": "2026-08-25T06:49:54.0000000Z"
+    },
+    {
+      "id": 30,
+      "title": "GLP-1 당뇨병 치료제 급여기준 개정, 심평원 재정영향 분석에 시행 지연 우려",
+      "source": "의학신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nay1RR2ZNRFROZUhka1BFTEo1U01pOTlWc0dpWVhxSlNkQWFSSFMzUHRZSXhwRUNETEJBX0wxa0ZXUzJkaG5RakE0ci1tQndsalVRV0o0ZU83YXhRQ0RMNmxDSnBWQ2V0OXVF?oc=5",
+      "publishedAt": "2026-07-31T07:00:00.0000000Z"
+    },
+    {
+      "id": 31,
+      "title": "인바디, 비만치료 확산 수혜 …영업익 58% 성장 전망",
+      "source": "메디파나뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcmlOc1VSR0dKQVdFTmRQYXdleUs5ZE9MVDQxYTd5THFQUzZLR3FZRTd2V2dSV3Voam5kU1dtVXRHTHd3aGdsOXJIQ0xPTnhCcFNtRVREVDVHZ3NPT2hUU2N5STQ1dGhSdkpN?oc=5",
+      "publishedAt": "2026-08-27T01:39:24.0000000Z"
+    },
+    {
+      "id": 32,
+      "title": "[GAM] 아밀릭스 ① GLP-1 '역발상' 신약 3상 성공에 64% 급등",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMNmNHR1dPRjZyQmJPOE43OW5maGVNRFJhU3U4a3MwX0paVERFZDdfRzhrZmNkX2pxTGZOaUNNSFJuWmFqa0hLN3A1cllQaVhyUXh2bl83cHViN21V?oc=5",
+      "publishedAt": "2026-08-19T17:01:00.0000000Z"
+    },
+    {
+      "id": 33,
+      "title": "GLP-1 투약, 급성 췌장염 7건 보고…식약처 \"모니터링 강화\"",
+      "source": "데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoSW1mYVdfamFJWTNGQ01mVG93SXBOWEpuemlnZTZoSU8weWFLcVZ6TEI5ckpxRzBJenJweHJ4cFZNek9VVE1xY2NjYzlITmFkQ2xxV2FR?oc=5",
+      "publishedAt": "2026-08-20T08:30:11.0000000Z"
+    },
+    {
+      "id": 34,
+      "title": "South Korea Reviews Pancreatitis Reports in GLP-1 Users",
+      "source": "히트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83dURCSHF4bFFNMXNhNU1hX3hDZzNZLUVfazNkbVM3YTZxckt0WHFCRFVjUlFFeG9nd3JCU1BHajZhYkRPVWxZNmJQNnNZVWttZWw0d3Q3TGd2Nkt0d25uNkptM1Z5enhTTDZR?oc=5",
+      "publishedAt": "2026-08-20T07:00:00.0000000Z"
+    },
+    {
+      "id": 35,
+      "title": "한미약품, GLP-1 비만 신약 ‘에페’ 개발 과정 다큐로 제작",
+      "source": "데이터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9acUEtTTNPMFRTM2EzQ0VZMHNRV3RSSzMyYVhVMzQzZ3hJRmJ0LWdpd1FJQTB3NHpJRGpWTFBjVjd6U3A1QVI5ZG5UeWpDLU92bzdqMjl1N3BETEp1eUFF?oc=5",
+      "publishedAt": "2026-08-25T07:14:31.0000000Z"
+    },
+    {
+      "id": 36,
+      "title": "한미약품, 자체개발 비만치료 신약 ‘에페’ 서사 담은 ‘H.O.P 다큐’ 제작",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TeElvTTVWZWVhRFlRc2ZkbmNhQTJNa1NOY1JLc3ZBR2F4cGtHc3Z3UDBPOThVUlYyeUd4VUVVYTA2bC02OHk0Z0xzd2tJcEtJbkZpQWVjblMwMHl0dlJrLXgwYw?oc=5",
+      "publishedAt": "2026-08-25T06:16:33.0000000Z"
+    },
+    {
+      "id": 37,
+      "title": "한미약품, 기술 반환 악재 딛고 GLP-1 비만 치료제 독자 개발 결실",
+      "source": "라이센스뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sX0lnUWY1WTJEQ2xGdndJY3VSZGVpWnVEYVQ0QjdYcDJJRm5mYlZBRFhOVm9HU3hEQTNWemc5dy1Rc3RkMFBMMlJmOG5iVjRDQTcxQXhuUHpVQmstV0o2T19hNnptazB1Y3N3?oc=5",
+      "publishedAt": "2026-08-25T07:41:08.0000000Z"
+    },
+    {
+      "id": 38,
+      "title": "디앤디파마텍, ‘근육 보존형 비만치료제’ DD18 글로벌 무대 첫 공개",
+      "source": "바이오타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TnpJdFF4VDhoWTh0YUNCck0wbHMwb3hpdGRoSDVqMEpWdkVOUDdGMmNVcnA2VFhQbU5JTXJ2ZW1EZHNMbUNSUGdtT2x3MmVXTFYyY1lqckNITjdZSzdBWGZiQzJSRlJHTWVReQ?oc=5",
+      "publishedAt": "2026-08-25T02:16:56.0000000Z"
+    },
+    {
+      "id": 39,
+      "title": "비만치료 판도 변화…\"인바디 = 체성분측정 필수재\"",
+      "source": "경제타임스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdm9OUlo3TWRJZWZaNHhZak1PT210b05sUXVIUXhGd0NKMXJIRGF2QnBUNzRpVGlnblZNUnNCWkFMTUpTU3g0TEpqdm9HbDd0Y0M0?oc=5",
+      "publishedAt": "2026-08-27T01:58:38.0000000Z"
+    },
+    {
+      "id": 40,
+      "title": "엔젠바이오-인천세종병원, GLP-1 맞춤치료 솔루션 개발",
+      "source": "메디팜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hQjU4SHFySnJHd0hqWnBKNkxGcFVUWVp0TUx5dkJJQV9RQkhoaW1IMi1xN1FBdXhVLWpBUlZfa0c2SGsxcDRWRUVhOWdUWHNRYUFkMERzdUZkbEVIdXNOeUQwa3BxSXFNNDJkNzVNT05ta0xMSEHSAXZBVV95cUxNYUI1OEhxckpyR3dIalpwSjZMRnBVVFladE1MeXZCSUFfUUJIaGltSDItcTdRQXV4VS1qQVJWX2tHNkhrMXA0VkVFYTlnVFhzUWFBZDBEc3VGZGxFSHVzTnlEMGtwcUlxTTQyZDc1TU9ObWtMTEhB?oc=5",
+      "publishedAt": "2026-08-27T03:08:13.0000000Z"
+    },
+    {
+      "id": 41,
+      "title": "이삼사일, GLP-1 사용자 겨냥 체중관리 앱 출시...디지털 헬스케어 사업 확대",
+      "source": "한경매거진&북",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4Slhja1VnUTJCQ1ZLV0pPbmFJMXVHdHhYVTM1SWxwd1hGc3h5WGZJSXlpNV9Sbk1XNk92TExRZ2M1YlZjVHhkMEhvajBqc0t1WGZPdkJBQ1Z5THFGbjRwTVI0NksxWThK?oc=5",
+      "publishedAt": "2026-08-21T07:13:00.0000000Z"
+    },
+    {
+      "id": 42,
+      "title": "\"음식이 싫어요\" 위고비 맞더니 돌변…날벼락 떨어지자 결국",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zNmFUVlM2SnJqY2VxNmxGZHZpX2U4Q1dyWnZrbnJsVXR2ZkF4Q19iaC1yeHJ6S1k5Sks4RGkyMlRHS2FWSUNuaHZkdWFOMzZwV1N0RjNRdnhWUQ?oc=5",
+      "publishedAt": "2026-08-21T04:24:29.0000000Z"
+    },
+    {
+      "id": 43,
+      "title": "HLB바이오스텝, 한·일 비임상 네트워크 확대…영장류 GLP·일본 시장 공략",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BbWNsTU9ieUp5U0lnQU9kWk5TWk9JWE0zYS1QQjBOdjZ2blJrSy1qSF95OTBrUjBVTjllWUVtRGoyNnhVZ29CSXBrOGNwYkpRZ252ckZvRVVDdw?oc=5",
+      "publishedAt": "2026-08-20T00:41:06.0000000Z"
+    },
+    {
+      "id": 44,
+      "title": "\"GLP-1·키트루다 다음은?\"…'새 기전'에 돈 거는 빅파마",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LbWFXRkZGZVRHQXRPWUtsOGwtRlVpSS1tZGhQZExEVkJ2S3JidUFKeVA4TjZyUXg3R2t6enZzYXY2OVJYRzYzY2hNUmxlcmNidmtyQWhkYjZGSkRYMnRBYjVB?oc=5",
+      "publishedAt": "2026-08-26T02:51:51.0000000Z"
+    },
+    {
+      "id": 45,
+      "title": "HLB바이오스텝, 日 시믹·아비테라와 MOU…영장류 GLPㆍ일본 비임상 공략",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBnQ2QxNFh6ek4tMS03aFhqT3h3d3dBSUE2MkVCNDZNSXZtcUx2ODdaUXFsQXkySVE2a1pXZzR6VjlqMTMxaEE?oc=5",
+      "publishedAt": "2026-08-19T23:34:04.0000000Z"
+    },
+    {
+      "id": 46,
+      "title": "마운자로에 '소식좌' 된 미국인들…식품업계 비상",
+      "source": "마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44al9MaGc1amhwREpoN2ZFT0k0VlJfOEtBdmJ3U1ZMTUF1RXVyb01PU3ZnVkxLUWt1M2l1bnM1QmFaYTlqSmxJR2d6LUo5UjM5YmpkaDN6Rm85Wi1EWWk4TmluNjdlUlItSjNJY1I2TXppLTQ?oc=5",
+      "publishedAt": "2026-08-19T06:25:30.0000000Z"
+    },
+    {
+      "id": 47,
+      "title": "“식욕이 사라졌다”… 위고비·마운자로 열풍에 식품업계 ‘비상’",
+      "source": "한경매거진&북",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVZGM2MzVvYWpVdEpUV0hBNzF0aHd2bEx4SW9MZmltQVBOdWI0a1hnWE50bG1YYnp5NF9lQ3pZeXVuUGdERkpkYk94a3lpR3YwOXdrekJfU0FwREh6WkhVWERqMUpWMkVqNjcyaw?oc=5",
+      "publishedAt": "2026-08-20T04:30:00.0000000Z"
+    },
+    {
+      "id": 48,
+      "title": "글로벌 경구 GLP-1 경쟁, 심부전 확장…일동·한미 후발주자 약점 극복할까",
+      "source": "edaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMk1jcDJ5ajJ1emRSNENsZjdNME4tczdGUzJJSVhtRUg0ZWs1blBnazRFZ0JsZ1hYM0dRN0NCY2F5UDVhMkdOU2J2R2JjNXVOT2M1V21YbTlwRklzWFR0OUFaLVN0d0hLMTBzRG9uLVZFclJvb1k0U3NZOHRaYmJ2ag?oc=5",
+      "publishedAt": "2026-08-24T00:06:02.0000000Z"
+    },
+    {
+      "id": 49,
+      "title": "‘BMI 25 미만’ 왜 위고비·마운자로 안 될까?",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZVc1SG9OSGNJaHI2LUlyUnRJN0lIb1dDdVlhaS1EQWVhM2swd0RMY0ZsWVNRMGRIS1JuN1ZPSFowYUtYc1ZEdW5ybW5yR1l5b3dIaU9SSnpPYmFFaUxBc2Z3T0ZMQQ?oc=5",
+      "publishedAt": "2026-08-24T06:56:00.0000000Z"
+    },
+    {
+      "id": 50,
+      "title": "이삼사일, GLP-1 비만 치료 사용자 위한 체중 관리 앱 ‘키폴로지’ 출시",
+      "source": "비욘드포스트",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zWm4zMC1fRFV5RDFhYktFTFlfWmFUbUh1eWN2aW9oX2pjQXJBZmJETjhJZVY5YUEtRTd5U2k5U2ZWSlAyMllsUjMxa3V5YnhndmhINFlzVzFaa0dQVHN0eFpGaWFBTmw2dURTV3dSR08tWjhLN19vd2ZCQQ?oc=5",
+      "publishedAt": "2026-08-21T06:48:53.0000000Z"
+    },
+    {
+      "id": 51,
+      "title": "엔젠바이오, 인천세종병원과 GLP-1 맞춤치료 솔루션 개발 협력… 한국인 임상 코호트 구축 ‘첫 발’:약품신문",
+      "source": "약품신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NRjhJMHdVSDBBcHd2eFpZeG5vN0MzZk55QzhheXljMjBFTkttQmZWTHNJSHVMYnd3WWFRZTlqX1VtYzjSAWBBVV95cUxQZWM4aDFUelZ0LWhIbkhIVldIT2djVlU0aWV0STRxbW1Bc09mVG9aYy1lWmVUbTFNdnNOc29PNDRWd2ZHeDZwYzBwSHl6ZG5Bb000TXlRTFRZS1V1MXBqTUY?oc=5",
+      "publishedAt": "2026-08-27T00:05:00.0000000Z"
+    },
+    {
+      "id": 52,
+      "title": "비만 생쥐에 ‘이 물질’ 투여했더니…에너지 소비 최대 18%↑",
+      "source": "지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBldlhBcThMeDFudXJHRE1oeDNYYTlDTW01blJnNmFqVFlpVTQ0SGR6Ty1JbFctSFZkeXdNM01CUng1SUxnVjUzTF9SNTRRcjZ0Qy1naTBn?oc=5",
+      "publishedAt": "2026-08-25T01:26:38.0000000Z"
+    },
+    {
+      "id": 53,
+      "title": "엘리 릴리(LLY) 영국 경구용 GLP 1 출시와 가이던스 상향 이후 밸류에이션은 어떨까",
+      "source": "simplywall.st",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3dGNzQ2TG80SDRLS19RVGhmVWNrMWlwTG9pSFJwSFFLbWdRcHBWSGp3aUhDT1BFTVZ5YVlrT2M0RnVoTV9oOThmdEFKSl9rQ3V6RS1ndkM4a2hjeGFBeHZ3cGxlbk9GRlk2aDA4aXpVbUN0X3Z0RTFER3JwbUJVTmhzbmZ6RW0zMF9BaUVPQWRBejV4d0tuMmNvS3dFLW1z0gGmAUFVX3lxTE1VdjhWbVFIU092Y0FOYk0wSEdpa2NBdzhfLVYxOXE5c25aSGNVYzQ1aHhJQXhhbEVFM3ZXOElXR0tJZkVWaGtjTV9pTzdpckZmZUgzT1cybmEwOHhWNU9KYjdBMURzVDZONm5wZWRlQUh4LWV6MkxZWEc1VVV6dGhQR29jWnNJZFpZVW1tbE1YOWtKTUQxS1Iwb0NnMHAySVdHXzB5Q2c?oc=5",
+      "publishedAt": "2026-08-24T07:00:00.0000000Z"
+    },
+    {
+      "id": 54,
+      "title": "파운다요의 영국 GLP-1 승인 및 새로운 연구개발(R&D) 계약 체결이 일라이 릴리(LLY)의 전망을 바꿀 것인가?",
+      "source": "simplywall.st",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0hXOW5sY1o4LTJvQm9uX24tMHQ0Rkp0VWtKZzdVM3FnWktSX193UUJnQ181ZzRwQVdYa3E1ZXFPMkUycDBqeW5iUlNwTnhZdkU5ZnNHaFZsYmNqOVZkV3YyeVBDS0FELUF2YVVsNGRZeE1hU1JNTnRzNWluNktMNnhJeTF0N1ZBYVpTelNRTGNFYXFxNE8zSUFnS1o2aVBK0gGmAUFVX3lxTE9JYS1yWXZobGRSbWhUX1RQLU9mR0ZoZG5hM0dwdWluNXlqUFNGa2hneU82Ri1JY2pHeTVoeUFnOENGaFRmSmlxdHFqbVNCV0VEZ2VQZms4UjZsMXdoQm5zbDNVQkZMeDkyV1FaaEVLemd1b0FSdGs1eTFfdDNNMk1NdGg3cGFsSTRFX3JGX3RMOGVyTWYxM1JMcFJDNXBXRDFmNXN6OHc?oc=5",
+      "publishedAt": "2026-08-20T02:38:07.0000000Z"
+    },
+    {
+      "id": 55,
+      "title": "먹는 약부터 근육 지키는 약까지…비만약 '3위 전쟁' 불붙었다",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GQks0YTVIOUpsMURkakFmYy1xcTU3U25HWGxMbzRoV0ZfdWVEN0xUYkt3ZUhsZDBCLW5fMkRLS3pYLUU3M3lXTTExeWZlU2ZobDM3QllDQ2NQc1BrYlVHVk1GbXlvd9IBZkFVX3lxTE9GQks0YTVIOUpsMURkakFmYy1xcTU3U25HWGxMbzRoV0ZfdWVEN0xUYkt3ZUhsZDBCLW5fMkRLS3pYLUU3M3lXTTExeWZlU2ZobDM3QllDQ2NQc1BrYlVHVk1GbXlvdw?oc=5",
+      "publishedAt": "2026-08-26T21:20:00.0000000Z"
+    },
+    {
+      "id": 56,
+      "title": "비만 치료의 새로운 시대가 열렸습니다: 체중 감량부터 심혈관계 보호까지.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFNidDEwUUtmMG9ZUEZaSm9XT0VXMUpFa0pkQTVzTDBUNkRYeGZqWlhvOXdrUjhpZk1uUS0zS3hfdXRVdWRwQjd2elBSRU5PbUh1YUVwZU9hSEh4S08wVlJTNEVqeUpXVk5qbEY1eDAzbEItUlRvNm82anNOenVGRWQ3SzB2Uks0QXlVQnQydjlUNG9IZEhQQW1PT2tzQQ?oc=5",
+      "publishedAt": "2026-08-25T22:29:42.0000000Z"
+    },
+    {
+      "id": 57,
+      "title": "[다산고] [의학 한 스푼] ‘기적의 다이어트 약’을 넘어, GLP-1 치료제가 제시한 새로운 의학 패러다임",
+      "source": "우리학교신문",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LOGVhazFhZzZrT0QxR1B6WXphbHp4ejEwYTVhVmlWQjFLc0p1eDZmazRCc2xOS3drY2ZkZHNObDFVM0N5S0tfc0VIbFBmVlV6?oc=5",
+      "publishedAt": "2026-08-23T01:14:00.0000000Z"
+    },
+    {
+      "id": 58,
+      "title": "한미약품, 제넨텍에 비만 신약 ‘HM17321’ 기술수출 … 최대 23억달러",
+      "source": "헬스오",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xUGVheEViMzU5YjhVTnNIRmRmbm13anJjMVlQelplWVlyOWdZZ1N2WEJEVzktWkZUWERZanZvNTBRZlB2bG81U2F0MHNHNkNua2hweEZPYVE?oc=5",
+      "publishedAt": "2026-08-24T02:39:25.0000000Z"
+    },
+    {
+      "id": 59,
+      "title": "HLB바이오스텝, 日 시믹·아비테라와 MOU…영장류 GLPㆍ일본 비임상 공략",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UNUhHNDU2NnVOTHQ1YUU1T2g1c1A5RVdESVdNUndZX250WTkxVGVwVktzR2h3VzhiN1BTaU5yOGV1Xy03WEg3LTdNdUZmOVZWOEtPSg?oc=5",
+      "publishedAt": "2026-08-19T23:34:04.0000000Z"
+    },
+    {
+      "id": 60,
+      "title": "\"GLP-1·키트루다 다음은?\"…'새 기전'에 돈 거는 빅파마",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaDBoN1Q5WWtxR3kweTNKeEl3cldHdXhycjRMTmg0OW1Ub2psVzNiVm84aG04OVc1cjFlSHBEa1BMRkhwaTZ0c19maWRVcFpEb20tUVRscjV1SmdVbDZmSGNnT3V2NHp5OF96cTk3THBHQ2NvQ3E0MjdQSnRzN3FfTGJB?oc=5",
+      "publishedAt": "2026-08-26T02:21:00.0000000Z"
+    },
+    {
+      "id": 61,
+      "title": "한미약품, 국산 GLP-1 비만신약 ‘에페’ 개발 여정 다큐로 담는다",
+      "source": "Korea IT Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41LVFuVG9vak9UTzROeFVlWEI4clJxN2ZDMldHSlpvY3puLVpVZW8zb1pNdUdHV2lvS25ZUUxDcnRSM1dEeV9YQ0V5QXFGdUZ3Q2FWZ0N3b1lGZVduY2ZjR1FDTlZ4R1E5SElVQzlSVXE?oc=5",
+      "publishedAt": "2026-08-25T06:00:25.0000000Z"
+    },
+    {
+      "id": 62,
+      "title": "한미약품, 국내 최초 GLP-1 비만 신약 ‘에페’ 담은 H.O.P 다큐 공개",
+      "source": "글로벌뉴스통신GNA",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CVURETDFfY0x4Zm10N294akwxM1BLYXFoZ0xWcGNabVVFdUI0N2hKbGFibWJZRWViODZRMHlEVEY3Y0xaS1JTOWFlUDkxNks2RUt1SlBoajZRazdhNFdvRTNyMVhqSGVpLTFfQUMtVE93QnBQ?oc=5",
+      "publishedAt": "2026-08-26T13:37:31.0000000Z"
+    },
+    {
+      "id": 63,
+      "title": "비만치료제의 뜻밖의 반전…‘배고픔 뉴런’이 체중감량 돕는다",
+      "source": "헬스코리아뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZNjRvWE52V20wLWE1dkE0RGpFdXF5SGo3ei1aTHVXQ3JOLVcwNWl6c3dWbVNzck9IRGNxUkZVZGJFdzhxZTlKQlF4X1UwQk0wMjNEWVNIOUZibVBhSkpLM3R1VGZCam8?oc=5",
+      "publishedAt": "2026-08-21T09:53:23.0000000Z"
+    },
+    {
+      "id": 64,
+      "title": "\"위고비·마운자로 효과 미리 안다\"…엔젠바이오, 검사 개발",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOUThCV0MtS1FHVGlTVHJreV9nUzl3RlVPR3pRVzYwZThtdFgtdkhOZE4xbXN1akU5SkZFLWdIR0ZZTEZMU0Z6VGZ3WGoxc1lKbXJrSlZ6bTJ0dEgzTWJkN2JONVVHQdIBZkFVX3lxTFBOUThCV0MtS1FHVGlTVHJreV9nUzl3RlVPR3pRVzYwZThtdFgtdkhOZE4xbXN1akU5SkZFLWdIR0ZZTEZMU0Z6VGZ3WGoxc1lKbXJrSlZ6bTJ0dEgzTWJkN2JONVVHQQ?oc=5",
+      "publishedAt": "2026-08-27T02:19:32.0000000Z"
+    },
+    {
+      "id": 65,
+      "title": "HLB바이오스텝, 日 시믹·아비테라와 MOU…영장류 GLPㆍ일본 비임상 공략",
+      "source": "이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpcVZfbTlZLVRCaFpZOGJxNlI0ZFVhcFJiTUxhUGJRam1jcEpWUWExNW96TTRfZ3U0aHh5dnZaOEljdG1NLTNFV3dfMHU0bE1XbS1qdQ?oc=5",
+      "publishedAt": "2026-08-19T23:33:00.0000000Z"
+    },
+    {
+      "id": 66,
+      "title": "“식욕이 사라졌다”… 위고비·마운자로 열풍에 식품업계 ‘비상’",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CS3Z1SDF1djlCcmhJU3NxVmZHTXFCdkN3cjZacVdvU0dET3hfM3dvZ1RCYThwRlBHS0pEd3NWcmlubVkxZnExQVA1OA?oc=5",
+      "publishedAt": "2026-08-20T04:32:09.0000000Z"
+    },
+    {
+      "id": 67,
+      "title": "유럽, 의약품 공급망 관리 강화…경구용 GLP-1·두드러기약 허가",
+      "source": "뉴스더보이스헬스케어",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yOE41cGVTeGNWZGItUm83MDkwdEwtS05ueTdKbUI1SGZsY21aM3EyT3Y1b3hUdkFCUHQ4NkhsX2lzcWZ0LTFsT2FaOUNoWHZ0b2ZNT1g0T1A3RFJvOHdRWTNvMDgtY0gwRmxTU0VMQQ?oc=5",
+      "publishedAt": "2026-08-24T21:00:00.0000000Z"
+    },
+    {
+      "id": 68,
+      "title": "\"비만약이 효자\"…'기술수출' 한미약품 다음 어디?",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DXzJKekg5eFVIMmYyVlNPT2FqaHZvOUlVTFVHMVRIVDIzdzk5YmxuMEVlSnloVF9DSU53aGFMcGlfUzNEZnVzV2l4SDRBU3hYTFBORGF0ZklpalhBVDhlTXFTTmFXWEFnTzFFQVIyYlFhRmJmZVV0aNIBeEFVX3lxTE5DXzJKekg5eFVIMmYyVlNPT2FqaHZvOUlVTFVHMVRIVDIzdzk5YmxuMEVlSnloVF9DSU53aGFMcGlfUzNEZnVzV2l4SDRBU3hYTFBORGF0ZklpalhBVDhlTXFTTmFXWEFnTzFFQVIyYlFhRmJmZVV0aA?oc=5",
+      "publishedAt": "2026-08-25T04:26:05.0000000Z"
+    },
+    {
+      "id": 69,
+      "title": "근육은 지키고 지방만 빠져…135조 비만시장 ‘게임 체인저’로",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sOTdTWlRseElnblBKYzZNdm5yeFpQMVBXUjdBb0VQNkRjSnZkcVRsbVd2RktrNnRIbGRtanVqRFhSOWtIMXFrMU5uUTItR29HUGc?oc=5",
+      "publishedAt": "2026-08-24T09:04:35.0000000Z"
+    },
+    {
+      "id": 70,
+      "title": "“식욕이 사라졌다”… 위고비·마운자로 열풍에 식품업계 ‘비상’",
+      "source": "v.daum.net",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aSzljMlpJWF9OOFRSa05RTm9DRmtnUzZMTlRMM01aWjREeDhfMlpHVXRoOGJOYTdOVXZMd1RVU1dhVkNfQkE?oc=5",
+      "publishedAt": "2026-08-20T04:32:09.0000000Z"
+    },
+    {
+      "id": 71,
+      "title": "한미약품, GLP-1 비만 신약 ‘에페’ 개발 여정 담은 다큐 제작",
+      "source": "라포르시안",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbXd2X2pwd3p6b2dXUUhMYVppRkZHaDRCVV80S3lxTlBueFh4WUxPcmJnMGhoNjF2ZUJLTTczYjdRSDFneG44R2VpUkEzVUpHRHpBaXU2MENaYUFoRnM0TV9ORmNLNUMxLU1aMkhB?oc=5",
+      "publishedAt": "2026-08-25T07:29:45.0000000Z"
+    },
+    {
+      "id": 72,
+      "title": "한미 '에페', 국내 첫 GLP-1 비만약 탄생기 : 제약회사",
+      "source": "의약일보",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85c0pRUkRSUUloT05YZlRCeGllSzBnREV2TkNSbmtmTGpMb0hOZDgzWEd4d2RKYWMxXzZJX0ExbXhDVDBnUndDM1B2dC00dnR0Wldv?oc=5",
+      "publishedAt": "2026-08-25T07:00:00.0000000Z"
+    },
+    {
+      "id": 73,
+      "title": "[이슈]\"먹는 약·월1회 주사\"…130조 비만치료제 '격돌'",
+      "source": "경제타임스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDQ1BydUhlRlAySHZ4dWlBNVNvYW92Mk84UEhLVWdjcmRROFVWdHVfWnlKQ1FZYWZOUXVqdU9NTHVTWDJFQnpxTzcyWlppNmstcWZn?oc=5",
+      "publishedAt": "2026-08-26T00:01:43.0000000Z"
+    },
+    {
+      "id": 74,
+      "title": "“도전과 열정의 기록”…한미약품, ‘에페’ 서사 담은 ‘H.O.P 다큐’ 제작",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FcEFfUmR2Y05UMEhjRUhLRzRzellqQ0hzak5acW5GQ3JOOG9vVkpvVEVvY1hfeUNMWHBWQVdkazRDUzhpRGF2QWZfNjk5c0lJaE1wS05mV0k4QQ?oc=5",
+      "publishedAt": "2026-08-25T05:31:34.0000000Z"
+    },
+    {
+      "id": 75,
+      "title": "인바디, '임상부터 처방까지' 비만치료제 핵심 인프라…'10억명 규모 밸류체인' 공식 편입",
+      "source": "프라임경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EZjRLcFJUeHlBVGxocnRDcUZqdTIwbG14NzI5SFhpSGV5Wng2N3o3dl8tLXJmSlpsM0RxVUVGUmRGTVVlQkl2cHBHSmdXTFRseTVEbFRNOWZPU1h1b2FZRkdVazJtOHJRV1BqQw?oc=5",
+      "publishedAt": "2026-08-26T23:17:21.0000000Z"
+    },
+    {
+      "id": 76,
+      "title": "디앤디파마텍, UCN2 타겟 비만신약 전임상 최초 공개",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rbngzUE5RckZXb2pvWlB2TlpmaWNCUURKclBqRlY5SlRiZkZJS3dHZ0FqZEJUbFg0c3NTVE5naVNuVWhQYVFvbG5BRUlkYkx1d3JIUmVubWFaSlZhR04wc2FTdTYxb1NkdHQ0anNVR3IxUjlNa2U0RNIBeEFVX3lxTE9rbngzUE5RckZXb2pvWlB2TlpmaWNCUURKclBqRlY5SlRiZkZJS3dHZ0FqZEJUbFg0c3NTVE5naVNuVWhQYVFvbG5BRUlkYkx1d3JIUmVubWFaSlZhR04wc2FTdTYxb1NkdHQ0anNVR3IxUjlNa2U0RA?oc=5",
+      "publishedAt": "2026-08-25T00:14:29.0000000Z"
+    },
+    {
+      "id": 77,
+      "title": "\"비만약 '에페', 이렇게 탄생했다\"…한미약품, 다큐 제작",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Gb0lLbTQ2cm01UVFIR1EwRHF5Q3BiWVVZYmxGeXFOeS15MlIwTmkzV3pTNkRoVTBJWXB1Ui1WSjRlb2hrSURvdWFRdklneGN2dk5lczVob0FHZTVydVRqQTRKc2ZiX1hNRmNsc3VyOEZxdzlpRFIwUdIBeEFVX3lxTE1Gb0lLbTQ2cm01UVFIR1EwRHF5Q3BiWVVZYmxGeXFOeS15MlIwTmkzV3pTNkRoVTBJWXB1Ui1WSjRlb2hrSURvdWFRdklneGN2dk5lczVob0FHZTVydVRqQTRKc2ZiX1hNRmNsc3VyOEZxdzlpRFIwUQ?oc=5",
+      "publishedAt": "2026-08-25T06:37:46.0000000Z"
+    },
+    {
+      "id": 78,
+      "title": "한미약품, 국내 첫 GLP-1 비만약 '에페' 탄생기 담은 브랜드 필름 공개",
+      "source": "뉴스드림",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYMDVsVl93eV9NWVBoTEs4NnVTeXlKX2tCN0EwV24zZ25VVVF6ZTdRTnVCbkh0RW5hX0JYT05UZzJYamMyR2lkVVdXcnRxV0ppN0RzNF85ZzdVTlUzeHFLaFhoTmVRR2c4TkNYUDBn0gFuQVVfeXFMUFgwNWxWX3d5X01ZUGhMSzg2dVN5eUpfa0I3QTBXbjNnblVVUXplN1FOdUJuSHRFbmFfQlhPTlRnMlhqYzJHaWRVV1dydHFXSmk3RHM0XzlnN1VOVTN4cUtoWGhOZVFHZzhOQ1hQMGc?oc=5",
+      "publishedAt": "2026-08-25T23:29:54.0000000Z"
+    },
+    {
+      "id": 79,
+      "title": "한미약품, 첫 국산 GLP-1 비만신약 ‘에페’ 개발 여정 다큐로 담는다",
+      "source": "스마트경제",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DSmJDTHZQbUhSQVlBZVlPa1BoaWhCVFZuaHl0TVp3UzVDOGxyQWJwbkM3Ti1xRFNLeTFkQzY3RER6dEhBa2puZWtkS2RRQVFXNVJ0dlFkaTh5RDNtUE1UNFpGcG5vbmJUZm11QktxQQ?oc=5",
+      "publishedAt": "2026-08-25T06:30:00.0000000Z"
+    },
+    {
+      "id": 80,
+      "title": "엔젠바이오, 인천세종병원과 GLP-1 비만치료제 맞춤검사 개발 MOU",
+      "source": "edaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR0JVT0pLY2xWaU9qQW1LN3dOMEtDcHkwZ2lTb3p3TGlnOFZ6X1E1QWl1cUVyZHlaaFNsTkUtdkR0c1JiMFZpUExRRmZFTmVUQkhGeTh0c1J0TFBULU0wVUNOTmFibzk5X3ZqSl8zTlIzRllwX0hrZEUtOWYwSThKVA?oc=5",
+      "publishedAt": "2026-08-26T23:51:57.0000000Z"
+    },
+    {
+      "id": 81,
+      "title": "비만약 에페로 또 잭팟 노리는 한미약품… 가격·공급망으로 마운자로·위고비에 도전장",
+      "source": "아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03c3c4aFFycWpMVXEzVVpxd0k1b1pQUkRvcXl4YkdQRkhwRDlNUGt5MkE0MWZURTVKUEdFTVNtOUdSYzZKQi1tSVVwc3I0U3lHSWx6Vk9RTjXSAVhBVV95cUxNN3N3OGhRcnFqTFVxM1VacXdJNW9aUFJEb3F5eGJHUEZIcEQ5TVBreTJBNDFmVEU1SlBHRU1TbTlHUmM2SkItbUlVcHNyNFN5R0lselZPUU41?oc=5",
+      "publishedAt": "2026-08-25T09:16:43.0000000Z"
+    },
+    {
+      "id": 82,
+      "title": "이 새로운 화합물은 비만 치료에서 근육량을 감소시키지 않고 지방을 태우는 데 도움을 줍니다.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUFsTWV6ZXNXamN4aS1WVW9EM05xSEFKX1YxMXg1RGdXRUhXTW5VOEZ0b00zX1FuX183TG9Yc3JvVEZHRkpDS1lvc2JHZmoyZnRlNXpTQzhpYlBhZEpKVTlfNWF6UEJzYXR3a2Z6MkU0X0tBa1ZKd2JjZjB0NmQyWFE4NE41OFZtcG1vOWc0OVNhcVA4QUhz?oc=5",
+      "publishedAt": "2026-08-26T05:29:10.0000000Z"
+    },
+    {
+      "id": 83,
+      "title": "엔젠바이오, 인천세종병원과 GLP-1 맞춤치료 솔루션 개발 협력",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PSlpQUXRnQTU4OThEaHpxYWhWZEpQMVpCZU1uRTJXb1ZzdEo3OGZuNUw5amVjaE5yZHpFYS1UallWREk2dG1sdVlzTEZiSTV4SGJKRE5PQkpnLXEzQk41Y054d3NiQ0VoR1d0b1A3TFJMemQ3ZDhTTA?oc=5",
+      "publishedAt": "2026-08-27T00:09:00.0000000Z"
+    },
+    {
+      "id": 84,
+      "title": "IFF 보고서, GLP-1이 인도 소비자들의 식품 선택 및 식사 행동을 재구성한다는 사실 발견",
+      "source": "경기시사투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15TjJhWVE0aGRMNEd5LVRSQnV5SDdJaDlFYU8xTXRoamdnZkx2dUtLb2hya3dLR25OSTlBdjlMUmdrb0pMYVNWdWlIajFVSjNXSm11TUk2NnNjVkZHenc?oc=5",
+      "publishedAt": "2026-08-27T05:32:00.0000000Z"
+    },
+    {
+      "id": 85,
+      "title": "엔젠바이오, ‘GLP-1 맞춤치료’ 시장 진출",
+      "source": "이머니뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uLTdyNUJ3alEzQWxGZEctb3BDS3A0VmtmalpfdWxaeFJiYm5WSFRvdHlQUVExQkpONVhKdDV0VDZHdUpLNUNyVXJRVXZGYmFNdnRWbVlIR1lPcVBRVG5aMUd0VFZJdnU2V2dscA?oc=5",
+      "publishedAt": "2026-08-21T00:09:36.0000000Z"
+    },
+    {
+      "id": 86,
+      "title": "어센트 AI \"다이어트, 식단·운동에서 GLP-1 계열 비만치료제로 관심 이동\"",
+      "source": "월요신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mVVpJUHk5THJLMFduYnI2NDd5YXFfVzI2TGxuZUNLb0tOcFltdWVUX0NoaUp3VmxzQnhGWm5kMDBjZmtjXy05WFVUTDRKN2NNY1dZRldZU0MzZnotRGpjR2Ewc1NVMEhFZVE?oc=5",
+      "publishedAt": "2026-08-24T23:11:17.0000000Z"
+    },
+    {
+      "id": 87,
+      "title": "먹는 비만치료제 시대 도래… 해외는 '상용화', 국내는 '초기 임상' 5년 격차",
+      "source": "미디어펜",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hRXp5VnNwYWZ1WTVnR1lFTlZZaXpZbFR4TlFaT0ItVWctNTlURFNmNG1wZDN3UEVQdmhISnNyU3NMckthYURsc0QyeFdqeUFyOVZYSGF4bVrSAVhBVV95cUxPYUV6eVZzcGFmdVk1Z0dZRU5WWWl6WWxUeE5RWk9CLVVnLTU5VERTZjRtcGQzd1BFUHZoSEpzclNzTHJLYWFEbHNEMnhXanlBcjlWWEhheG1a?oc=5",
+      "publishedAt": "2026-08-25T05:49:27.0000000Z"
+    },
+    {
+      "id": 88,
+      "title": "\"GLP-1 다음은 근육 보존\"…한미약품, 차세대 비만치료제 승부수",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByeFNQa2V5dUVENlROb1NwNTI3N1RlcmIyUnVmS2tIOXVxRXZ0N2Q5SjBrRUxVY3pCY3VXZUhUV19Qam5UaGxyaWNKZXJRR0M3SHRN?oc=5",
+      "publishedAt": "2026-08-26T02:01:00.0000000Z"
+    },
+    {
+      "id": 89,
+      "title": "엔젠바이오, ‘GLP-1 맞춤치료’ 시장 진출…치료반응·부작용 예측검사 개발",
+      "source": "edaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGxCMmMxSGNnWFVIekxRSk53U3MtNHFxeS1EUTNJUlc1ZXZHcWVkRHpUekF3UzlUa29oU3hJV05YWUxIUDlOa21QM1E5VGtOZ0FjTHZ3WUNpenN2b1dPczRZTUs3VGdIVHpUZXdFYWZkSVYyTjQ1VTVNTG1pQXhYTw?oc=5",
+      "publishedAt": "2026-08-20T23:43:48.0000000Z"
+    },
+    {
+      "id": 90,
+      "title": "“난 왜 살이 덜 빠지지?”…‘마운자로’ 효과 사람마다 다른 이유",
+      "source": "레이디경향",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UcXhZS3hWMXRKQW9Kam5TZ25jeHZ3OTU4Sy1WV2xObVdvT3huVzZlSV8xeWswUm11T1h6d1dfMFp5RmhaaGJMRF9oaXVIMnFfT1oyS1JvdUNKbF9odGNucl94N0Y?oc=5",
+      "publishedAt": "2026-08-25T09:07:00.0000000Z"
+    },
+    {
+      "id": 91,
+      "title": "위고비·마운자로 효과, 투약 전 예측한다…엔젠바이오 유전자검사 개발",
+      "source": "hdnews.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NYkF4akJISk83UGF3YnNLekRYRzQxX2szLTJaLWVhbWVrZUhGdTRYd2ZteUhqRUhOM2ZINGNPVzZpdjhVS0lqREc1RVJ0QTluVWZOdDdvT2lFd0FfcEc4OWNialprUDJPM2s4?oc=5",
+      "publishedAt": "2026-08-21T01:55:21.0000000Z"
+    },
+    {
+      "id": 92,
+      "title": "한미약품, '에페' 개발 여정 다큐로 담는다",
+      "source": "e-의료정보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LeHdNREN3UENoRTlEY0s3dExhT2Vzemd0MG1jX3JRRkxhbTVuamRjZENNTFhKM0JQSGZSV21sQWx2aXpSSWo4N0ZBOXF5SEEtLTdtYkFMSXFkQllvUW9VTi1UZ0tkclEyaDZvYlVISdIBb0FVX3lxTE1LeHdNREN3UENoRTlEY0s3dExhT2Vzemd0MG1jX3JRRkxhbTVuamRjZENNTFhKM0JQSGZSV21sQWx2aXpSSWo4N0ZBOXF5SEEtLTdtYkFMSXFkQllvUW9VTi1UZ0tkclEyaDZvYlVISQ?oc=5",
+      "publishedAt": "2026-08-25T08:48:08.0000000Z"
+    },
+    {
+      "id": 93,
+      "title": "엔젠바이오, 인천세종병원과 GLP-1 비만치료제 맞춤검사 개발 MOU",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PQkpQNjhTTzhOYk1nOVRSY2ppYVlRMHlaVUpEYjlFTlFjWF9iSTNfcDBBWGZiaG9UckFJZms5MGpKQzJVNU5BVThMci1GSG9HZ1pF?oc=5",
+      "publishedAt": "2026-08-26T23:53:00.0000000Z"
+    },
+    {
+      "id": 94,
+      "title": "\"피임약 먹었는데 임신\"...SNS서 쏟아진 '마운자로 베이비' 주의보 - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdjB3UnZlS2IxMmVNVVNFM0RjZUt5ZVJsUGFmYkFYQldBU183YXZtdUtoVTFFRmdtSV9pZlU2OTRnQTRkLWNkcVplNXM5LV9XaDhXd1V3Smlma1hEaG92MEdpWVBSOEVidFExWXlrbFQzVlB4NkU2QdIBfkFVX3lxTE5TcjBoRGhPN2thbnVXVFhqcE5lVUNXRy1sSzJBRkpSRXlwQUpTR0cxS2NGVmw2U0t3N2syQ3l2YmZVZXVQSENkNGhtM0dUWjc3QXNhOFdLWUp5MjA1TFEtaXdoeFNLUmNGcmpGaXdXS2ExS1Jnak1aQVpESHpGZw?oc=5",
+      "publishedAt": "2026-08-13T07:00:00.0000000Z"
+    },
+    {
+      "id": 95,
+      "title": "\"우리 아이도 마운자로\"…美 부모들, 자녀에게 비만약 쓰는 이유",
+      "source": "세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tdnQtYVRnQmloTXZkUjh5VEc4R1dHQWpaZmVQazRPUzc2bkJheGtLNUxCNk5CNGlEalZZeHRTZ0JWcFRWeVZnb0hYbTMxM1VQX2dSSzc3YVXSAVRBVV95cUxPZEVETlFfQW5VUEJ4VHJkSXlnRmNHNnNTY09UbkozUGdQdmlrcVlPZ2ZSOEkwcnQ0bnJTdVJDWVVXaGJRQzNrZkNUb2hkTEtqREpVMXA?oc=5",
+      "publishedAt": "2026-08-19T04:43:35.0000000Z"
+    },
+    {
+      "id": 96,
+      "title": "GLP-1 비만치료제 등 온라인 불법판매 359건 차단·조치 > 뉴스",
+      "source": "한의신문",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMFRUVF9Memo5SHNmWmtwd29La0RENWJyRFdpMlVvQVBadWFkd0d1OTRqN1VPcl82NjVaVEc5aFJTZkhYdWw3M0paQjVxUkRsd2tvRjB4dWFOYjdZWDhvOWtHelVVeFNGQk9wRERqMHp3MWhXcFd3Z1pBNVlSSXRSRUp2OGpjX0M3Uy1lU05TMVFkYVFrdk92NWVGOFZ3ZlY2UVpObEI5RUR5VkpiNWJXYlkwQkN6RkluV3U4b3JjdGZwbXZLdkZSVXZIVkRKOHQ2bC1Id1FCRjJrODlRVUs0RzFKVXpiR05JREw2Z0ZsSlZNeGpoMnRhd2haaE85bTFTSUR3Y2pmNG5rU2ZoQlY5YWROSDFIUWpvaFFUMEVQRUJUMk5FM1pGSjRJZnRVMlR0Z3lKQ3Y0NlhCSGNYMmhBUVFLZDVVZEdF?oc=5",
+      "publishedAt": "2026-08-23T11:29:05.0000000Z"
+    },
+    {
+      "id": 97,
+      "title": "한미약품, 비만 신약 '에페' 상용화 개발 여정 ‘H.O.P 다큐' 공개",
+      "source": "글로벌경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtR3AtZVFrd0RvM0l2Nkg0Zlo3R3kyRlBfbDlRWXhHMkhQTGlQQlpaWVVzdWJpY0p5bEVLc2JVa2Z3NGlLT1B6SVEybWZMcEM3WGtlMFQxbjBGbkxaZnc4NEhFYXpsT0Z5V1ZtN9IBcEFVX3lxTE1zRXNxUTlYckUteDF3cXlLZm9yeHZZN09GZU5WTzNVdFo5MC1sNldVUTkzeUVfZWFmaExBbUk0RGRnMkxhY1hqZHA1SUxVWnYyenNDNjQ1MFRadWMteVRZd2V1dWxkUHVIR3htWkRQY2o?oc=5",
+      "publishedAt": "2026-08-25T06:11:58.0000000Z"
+    },
+    {
+      "id": 98,
+      "title": "근육은 지키고 지방만 빠져…135조 비만시장 '게임 체인저'로",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Qa2pVLXdXbE5qTUhjM2NwSm5RZkdtVFM2SmxZOFdyYy1YN1VJRWhiWk1TRTR2OWZsSkFjVEJyZnJnNmNVSG9wcjJndk9GUVM2QUZJSGJVWWZQVnNnX2NRd2x5YnI1V294MVE?oc=5",
+      "publishedAt": "2026-08-24T09:05:00.0000000Z"
+    },
+    {
+      "id": 99,
+      "title": "SynbioTech to Present TWK10® Research and Microbiome CDMO Platform in the Emerging GLP-1 Companion-Nutrition Market at Vitafoods Asia 2026",
+      "source": "KIPOST",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN0pyTlQteDZGX0ltLWtyMHFkTjhzVElJTTZWZmZzazRnRVlVSWJlVVJFMXJtN1p0cVRBUHNjNExpcG9vYXJaTTV6ZEtUQTl0VVgyYlFjRURrU2NUNXpseGloeERSN2RU0gFsQVVfeXFMT1FlR2hDTkRwZHlBTWJ6a3NDbDNYTGRCdVd4ZG1NZ2ZKSVZqTTRQNEUzTlVVbk5zaDROZmUwRWdNeTdMRTZxb2NwS1d0aG9lZlNqOFltVVRZSS1jeDM4VnJWRVUxQk5jazZmcWJZ?oc=5",
+      "publishedAt": "2026-08-26T07:31:00.0000000Z"
+    },
+    {
+      "id": 100,
+      "title": "HLB바이오스텝, 日시믹과 협력…비임상 수주 확대",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYzlOQllteEduWUNVaXY4V29FbW5ZY2hXTXZfVEphWG1QQ3htQm1NaFN0d0RBdlI1YnFRUnludEF4bEpnYmJlZVFlcDZYYTZHcXc5VUN6TFRaNzc3V0dvNdIBeEFVX3lxTFBvS1g0ZjJ6QlZRM1RNa00waGx3aXI4TnVQVTJTSkRPck45R3NzNklJamFMZzQ0SlZmQ1RBRjdPVDZ5Qkp6UjdsXzJ5UDlZTzhQb0tRQmoxcEplNjlaSGNHWTYwQnVfZnI0dGxtODFURWlnWnU5ejd3cw?oc=5",
+      "publishedAt": "2026-08-20T00:29:32.0000000Z"
+    }
+  ]
+}
